@@ -1,7 +1,1 @@
-import { create } from 'zustand'
-
-export const useBear = create((set,get) => ({
-    data:[{id:1,name:"Ibrohim"}],
-    deleteData: () => set((state) => ({ count1: state.count1 + 1 })),
-  
-  }))
+export const Api = "https://to-dos-api.softclub.tj/api/to-dos"
